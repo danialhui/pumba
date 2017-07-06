@@ -7,5 +7,6 @@
 .rocker_cache
 .ssh_debug
 dist/bin
-.vscode
 debug
+config.bat
+node_modules
