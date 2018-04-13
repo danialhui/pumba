@@ -2,8 +2,8 @@
 .git
 .gtm
 .idea
-.vscode
 .bin
-.env
 debug
 /.gtm/
+config.bat
+node_modules
